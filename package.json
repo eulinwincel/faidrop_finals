@@ -1,0 +1,18 @@
+{
+  "name": "faidrop",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "start:demo": "node start-demo.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check start-demo.js && node --check db.js && node --check delivery-proof.js && node --check login-rate-limit.js && node --check js/app.js && node --check js/data.js && node --check js/admin-profile.js && node --check js/admin-riders.js && node --check js/payment.js && node --check js/pricing.js && node --check js/profile.js && node --check js/rider-application.js && node --check js/rider-profile.js && node --check js/role-auth.js && node --check js/shipment.js && node --check js/tracking.js"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "pg": "^8.16.3"
+  }
+}
